@@ -7,5 +7,5 @@ public sealed class TaskService {
         _items.Add(item);
         return item;
     }
-    public IReadOnlyList<TaskItem> List() => _items;
+    public IReadOnlyList<TaskItem> List() => _items.ToList();
 }
