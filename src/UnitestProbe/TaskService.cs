@@ -7,5 +7,15 @@ public sealed class TaskService {
         _items.Add(item);
         return item;
     }
+    public TaskItem Complete(string id) {
+        var index = _items.FindIndex(item => item.Id == id);
+        if (index < 0) {
+            throw new KeyNotFoundException($"Task with ID '{id}' was not found.");
+        }
+
+        var completed = _items[index] with { Completed = true };
+        _items[index] = completed;
+        return completed;
+    }
     public IReadOnlyList<TaskItem> List() => _items;
 }
