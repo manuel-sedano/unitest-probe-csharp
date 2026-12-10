@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("UnitestProbe")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+de7b9f3c574f04c44665292071e40c4b7673c32c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dc7808da34c587a683d21058d7a70a306354dff1")]
 [assembly: System.Reflection.AssemblyProductAttribute("UnitestProbe")]
 [assembly: System.Reflection.AssemblyTitleAttribute("UnitestProbe")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
