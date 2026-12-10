@@ -8,4 +8,14 @@ public sealed class TaskService {
         return item;
     }
     public IReadOnlyList<TaskItem> List() => _items;
+
+    public bool Remove(string id) {
+        var item = _items.Find(item => item.Id == id);
+        if (item is null) {
+            return false;
+        }
+
+        _items.Remove(item);
+        return true;
+    }
 }
